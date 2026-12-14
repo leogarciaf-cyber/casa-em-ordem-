@@ -1,0 +1,29 @@
+# Casa em Ordem — versão instalável (PWA)
+
+## O que está incluído
+- `index.html`: aplicativo.
+- `manifest.webmanifest`: nome, cores, modo de abertura e ícones.
+- `service-worker.js`: cache do aplicativo para uso offline após a primeira visita.
+- `icons/`: ícones para iPhone e outros dispositivos.
+
+## Como publicar gratuitamente com GitHub Pages
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo, por exemplo `casa-em-ordem`.
+3. Envie todos os arquivos desta pasta, mantendo a pasta `icons`.
+4. No repositório, abra **Settings → Pages**.
+5. Em **Build and deployment**, escolha **Deploy from a branch**, selecione `main` e `/ (root)`, e salve.
+6. Aguarde a publicação. O GitHub mostrará um endereço HTTPS parecido com `https://SEU-USUARIO.github.io/casa-em-ordem/`.
+
+## Como instalar no iPhone
+1. Abra o endereço publicado no **Safari** do iPhone (não dentro do navegador de outro aplicativo).
+2. Toque em **Compartilhar**.
+3. Escolha **Adicionar à Tela de Início**.
+4. Confirme o nome **Casa em Ordem** e toque em **Adicionar**.
+
+O ícone aparecerá na tela inicial e abrirá em modo de aplicativo. Abra-o uma vez conectado à internet para que o cache offline seja instalado; depois, as telas principais poderão abrir sem conexão.
+
+## Atenção aos seus dados
+Os dados são salvos no armazenamento local do navegador/dispositivo. Eles não sincronizam automaticamente entre aparelhos. Se você já cadastrou informações na versão anterior, exporte um backup JSON nela antes de começar a usar a versão publicada; depois, na nova versão, abra o botão de backup e importe esse arquivo. Guarde uma cópia do backup em local seguro.
+
+## Atualizar o aplicativo
+Quando houver uma nova versão, substitua os arquivos no repositório. O service worker buscará a nova versão na próxima atualização do app. Fechar e abrir novamente pode ser necessário.
